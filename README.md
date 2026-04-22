@@ -1,5 +1,5 @@
 # DSA Learning Repo
-This repo is a document of my journey of Data structure and Algorithms. Its divided into two main sections:
+This repo is a document of my learning journey of Data structure and Algorithms. Its divided into two main sections:
  * Dsa course -> Structure learning concept and applying those concept to solve the course problems from DSA specializtion
  * LeetCode Practice -> applying DSA concept through problem solving.
 
